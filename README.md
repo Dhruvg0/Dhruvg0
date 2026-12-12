@@ -1,9 +1,9 @@
  <!-- ═══════════════════════════════════════════════════════════════════════
-     DHRUV PURI · BUILDER'S CASE FILE
+     DHRUV PURI · DHRUV-01 SPEC SHEET
      ═══════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="assets/case-board.svg" width="100%" height="600" alt="Dhruv Puri's detective-style builder case file" />
+  <img src="assets/neural-sheet.svg" width="800" alt="Dhruv Puri, AI/ML engineer: a technical spec sheet of a robot whose parts are his six AI/ML projects, with his current SDE internship at ADP Hyderabad highlighted" />
 </div>
 
 <br>
@@ -39,48 +39,21 @@ I like turning interesting ideas into useful software. I'm exploring **machine l
 
 ---
 
-## `02` / Featured builds
+## `02` / Tech stack
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🧠 Knowmon</h3>
-      <sub>ENTERPRISE KNOWLEDGE · HYBRID RAG</sub>
-      <p>A learning-first enterprise knowledge platform designed to make internal information retrievable, explainable, and grounded in source citations.</p>
-      <p><code>Python</code> <code>RAG</code> <code>Dense + lexical search</code> <code>Reranking</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🤖 Deox</h3>
-      <sub>PERSONAL AI · DESKTOP ASSISTANT</sub>
-      <p>A personal AI assistant experiment exploring conversational memory, local models, vision, voice, and desktop interaction.</p>
-      <p><code>Python</code> <code>Ollama</code> <code>LLMs</code> <code>Tool use</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🩸 Raktara</h3>
-      <sub>HEALTHCARE · REAL-TIME PLATFORM</sub>
-      <p>A blood-donation platform concept connecting donors, hospitals, and requests through location-aware matching and real-time workflows.</p>
-      <p><code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Redis</code></p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="assets/skills.svg" width="100%" alt="Technical skills. AI/ML: Python, PyTorch, scikit-learn, Pandas, NumPy, XGBoost, MLflow, LangChain, Ollama, ChromaDB, Jupyter. Engineering: JavaScript, TypeScript, React, Node.js, Express, FastAPI, HTML5, CSS3, Prisma. Data and infra: PostgreSQL, MySQL, MongoDB, Redis, Supabase, Docker, AWS, Git, GitHub, Linux, Cloudflare." />
+</div>
 
----
-
-## `03` / Tech stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css,postgres,mysql,mongodb,redis,docker,aws,git,github,linux,vscode,pytorch&perline=9&theme=dark" alt="Tech stack" />
+<p align="center">
+  <img src="assets/pip-install.svg" width="400" alt="pip install oglodon-transformer" />
 </p>
-
-**AI / Data:** Machine Learning · PyTorch · scikit-learn · XGBoost · Pandas · NumPy · MLflow · LLMs · RAG · Embeddings · Vector Search
-
-**Engineering:** Python · JavaScript · TypeScript · React · Node.js · Express · SQL · PostgreSQL · MongoDB · Redis · REST APIs · Docker · Git · Linux
 
 <sub>Technologies reflect a mix of hands-on project work and ongoing learning.</sub>
 
 ---
 
-## `04` / GitHub activity
+## `03` / GitHub activity
 
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Dhruvg0&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&ring_color=FFFFFF" alt="Dhruv's GitHub statistics" />
