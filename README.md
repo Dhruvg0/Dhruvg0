@@ -1,9 +1,6 @@
- <!-- ═══════════════════════════════════════════════════════════════════════
-     DHRUV PURI · DHRUV-01 SPEC SHEET
-     ═══════════════════════════════════════════════════════════════════ -->
-
+<!-- DHRUV PURI · DHRUV-01 SPEC SHEET -->
 <div align="center">
-  <img src="assets/neural-sheet.svg" width="800" alt="Dhruv Puri, AI/ML engineer: a technical spec sheet of a robot whose parts are his six AI/ML projects, with his current SDE internship at ADP Hyderabad highlighted" />
+  <img src="assets/neural-sheet.svg" width="800" alt="Dhruv Puri, AI/ML engineer — Baymax technical project spec sheet" />
 </div>
 
 <br>
@@ -15,13 +12,13 @@
 
 ### AI/ML Student · Builder · Curious by default
 
-<img align="right" src="assets/red-john.png" width="125" alt="Red John smiley symbol from The Mentalist" />
+<img align="right" src="assets/baymax-flight.svg" width="165" alt="Armored Baymax hovering and waving" />
 
 I like turning interesting ideas into useful software. I'm exploring **machine learning, LLM applications, RAG systems, and backend engineering** — mostly by building things, breaking them, and figuring out how to make them better.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Dhruvg0-181717?style=flat-square&logo=github)](https://github.com/Dhruvg0)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/dhruv-purii/)
-[![Email](https://img.shields.io/badge/Email-Say_hello-8B5CF6?style=flat-square&logo=gmail&logoColor=white)](mailto:dhruvpurigoswami2004@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Dhruvg0-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/Dhruvg0)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let%27s_connect-2563EB?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruv-purii/)
+[![Email](https://img.shields.io/badge/Email-Say_hello-0369A1?style=flat-square&logo=gmail&logoColor=white)](mailto:dhruvpurigoswami2004@gmail.com)
 
 <br clear="right" />
 
@@ -42,11 +39,11 @@ I like turning interesting ideas into useful software. I'm exploring **machine l
 ## `02` / Tech stack
 
 <div align="center">
-  <img src="assets/skills.svg" width="100%" alt="Technical skills. AI/ML: Python, PyTorch, scikit-learn, Pandas, NumPy, XGBoost, MLflow, LangChain, Ollama, ChromaDB, Jupyter. Engineering: JavaScript, TypeScript, React, Node.js, Express, FastAPI, HTML5, CSS3, Prisma. Data and infra: PostgreSQL, MySQL, MongoDB, Redis, Supabase, Docker, AWS, Git, GitHub, Linux, Cloudflare." />
+  <img src="assets/skills.svg" width="100%" alt="Technical skills: AI/ML, engineering, data and infrastructure" />
 </div>
 
 <p align="center">
-  <img src="assets/pip-install.svg" width="400" alt="pip install oglodon-transformer" />
+  <a href="https://pypi.org/project/oglodon-transformer/"><img src="assets/pip-install.svg" width="400" alt="pip install oglodon-transformer" /></a>
 </p>
 
 <sub>Technologies reflect a mix of hands-on project work and ongoing learning.</sub>
@@ -56,12 +53,12 @@ I like turning interesting ideas into useful software. I'm exploring **machine l
 ## `03` / GitHub activity
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Dhruvg0&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&ring_color=FFFFFF" alt="Dhruv's GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhruvg0&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF" alt="Most used languages" />
+  <img width="40%" src="https://github-readme-stats.vercel.app/api?username=Dhruvg0&show_icons=true&hide_border=true&bg_color=000000&title_color=60A5FA&text_color=E2E8F0&icon_color=38BDF8&ring_color=2563EB" alt="Dhruv's GitHub statistics" />
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhruvg0&layout=compact&hide_border=true&bg_color=000000&title_color=60A5FA&text_color=E2E8F0" alt="Most used languages" />
 </div>
 
 <div align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Dhruvg0&hide_border=true&background=0D1117&ring=FFFFFF&fire=67E8F9&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+  <img width="55%" src="https://streak-stats.demolab.com?user=Dhruvg0&hide_border=true&background=000000&ring=2563EB&fire=38BDF8&currStreakLabel=60A5FA&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=FFFFFF&sideNums=E2E8F0" alt="GitHub contribution streak" />
 </div>
 
 ---

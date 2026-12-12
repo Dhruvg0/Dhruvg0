@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="210" viewBox="0 0 240 210" role="img" aria-label="Armored Baymax hovering with blue rocket thrusters and waving">
+<defs>
+<linearGradient id="red" x2=".65" y2="1"><stop stop-color="#ff7679"/><stop offset=".35" stop-color="#e63340"/><stop offset="1" stop-color="#8d1328"/></linearGradient>
+<linearGradient id="dark" x2="1" y2="1"><stop stop-color="#3c3546"/><stop offset="1" stop-color="#151521"/></linearGradient>
+<linearGradient id="white" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b9d0df"/></linearGradient>
+<linearGradient id="jet" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".2" stop-color="#7dd3fc"/><stop offset=".65" stop-color="#2563eb"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#2563eb" stop-opacity=".28"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="120" cy="179" rx="83" ry="30" fill="url(#halo)"/>
+<g fill="none" stroke="#3b82f6" opacity=".6"><ellipse cx="120" cy="182" rx="66" ry="13" stroke-dasharray="14 6"><animate attributeName="opacity" values=".25;.8;.25" dur="2s" repeatCount="indefinite"/></ellipse><ellipse cx="120" cy="182" rx="43" ry="8" opacity=".5"/></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="2.8s" repeatCount="indefinite"/>
+<!-- wing pack -->
+<g stroke="#621e30" stroke-width="1.6" stroke-linejoin="round"><path d="M89 68 52 52 17 73 23 103 61 91 91 112Z" fill="url(#red)"/><path d="M151 68 188 52 223 73 217 103 179 91 149 112Z" fill="url(#red)"/><path d="m26 76 29-16 24 14-25-6-26 15Z M214 76l-29-16-24 14 25-6 26 15Z" fill="#ff9292" stroke="none"/></g>
+<!-- legs and exhaust -->
+<g fill="url(#jet)"><path d="M91 145 Q84 166 96 190 Q108 166 101 145Z"><animate attributeName="d" values="M91 145 Q84 166 96 190 Q108 166 101 145Z;M91 145 Q87 159 96 177 Q105 159 101 145Z;M91 145 Q84 166 96 190 Q108 166 101 145Z" dur=".65s" repeatCount="indefinite"/></path><path d="M139 145 Q132 166 144 190 Q156 166 149 145Z"><animate attributeName="opacity" values="1;.65;1" dur=".45s" repeatCount="indefinite"/></path></g>
+<g stroke="#641b2a" stroke-width="2"><rect x="83" y="111" width="29" height="44" rx="13" fill="url(#red)"/><rect x="128" y="111" width="29" height="44" rx="13" fill="url(#red)"/><path d="M84 140h27v11q-13 9-27 0Z M129 140h27v11q-13 9-27 0Z" fill="url(#dark)"/></g>
+<!-- waving arm -->
+<g><animateTransform attributeName="transform" type="rotate" values="0 78 77;-17 78 77;8 78 77;-17 78 77;0 78 77;0 78 77" keyTimes="0;.15;.3;.45;.6;1" dur="4s" repeatCount="indefinite"/><path d="M77 73 Q60 81 49 65 L39 48 Q32 36 42 30 Q52 25 59 39 L69 53 Q87 49 92 64Z" fill="url(#red)" stroke="#701c2f" stroke-width="2"/><ellipse cx="43" cy="32" rx="13" ry="15" transform="rotate(-25 43 32)" fill="url(#dark)"/><path d="M35 25l4 8m2-12 5 9m1-12 5 9" stroke="#a5adba" stroke-width="1.5" stroke-linecap="round"/></g>
+<path d="M159 65 Q177 63 183 84 L193 109 Q196 123 184 128 Q171 130 165 115 L152 89Z" fill="url(#red)" stroke="#701c2f" stroke-width="2"/><ellipse cx="185" cy="118" rx="12" ry="13" fill="url(#dark)"/>
+<!-- body -->
+<path d="M83 59 Q120 44 157 59 Q173 78 169 105 Q164 135 120 138 Q76 135 71 105 Q67 78 83 59Z" fill="url(#dark)" stroke="#651d30" stroke-width="2"/>
+<path d="M81 65 Q120 48 159 65 L166 91 Q145 111 120 112 Q95 111 74 91Z" fill="url(#red)" stroke="#721e30" stroke-width="1.5"/>
+<path d="M90 115 Q120 128 150 115 L145 129 Q120 140 95 129Z" fill="url(#red)"/>
+<path d="M83 70 Q120 55 157 70" fill="none" stroke="#ff9598" stroke-width="2" opacity=".65"/>
+<circle cx="120" cy="84" r="8" fill="#3d3444" stroke="#ffa2a4"/><circle cx="120" cy="84" r="4" fill="#7dd3fc"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<!-- helmet -->
+<rect x="81" y="19" width="78" height="53" rx="26" fill="url(#red)" stroke="#721e30" stroke-width="2"/>
+<path d="M92 35 Q120 23 148 35 L150 51 Q120 67 90 51Z" fill="url(#white)" stroke="#8b2536" stroke-width="1.5"/>
+<path d="M105 44H135" stroke="#151b25" stroke-width="2.1"/><circle cx="105" cy="44" r="4" fill="#151b25"/><circle cx="135" cy="44" r="4" fill="#151b25"/>
+<path d="M101 25 Q120 18 139 25" stroke="#ffa2a4" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="77" y="37" width="9" height="15" rx="4" fill="url(#dark)"/><rect x="154" y="37" width="9" height="15" rx="4" fill="url(#dark)"/>
+</g>
+<g fill="#7dd3fc"><circle cx="57" cy="152" r="2"><animate attributeName="opacity" values="0;1;0" dur="1.9s" repeatCount="indefinite"/></circle><circle cx="182" cy="158" r="2"><animate attributeName="opacity" values="1;0;1" dur="2.2s" repeatCount="indefinite"/></circle></g>
+</svg>
